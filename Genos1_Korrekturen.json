@@ -1,0 +1,3500 @@
+{
+  "Ballroom|Cha-cha1.T558.prs|Pad": {
+    "msb": 104,
+    "lsb": 25,
+    "pc": 91,
+    "voice": "TranceChordz"
+  },
+  "Ballroom|Cha-cha1.T558.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 43,
+    "voice": "AfroCubanKit"
+  },
+  "Ballroom|Cha-cha1.T558.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Ballroom|Cha-cha1.T558.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 4,
+    "voice": "SingleCoilGuitar"
+  },
+  "Ballroom|Jive1.T558.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 4,
+    "voice": "SingleCoilGuitar"
+  },
+  "Ballroom|Jive1.T558.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 81,
+    "pc": 82,
+    "voice": "BaritoneSax"
+  },
+  "Ballroom|Cha-cha2.T558.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Ballroom|OrganCha-cha.T558.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Ballroom|OrganRumba.T558.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Ballroom|OrganRumba.T558.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 42,
+    "pc": 19,
+    "voice": "Sixteen&Odds"
+  },
+  "Ballroom|Pasodoble1.T558.prs|Pad": {
+    "msb": 0,
+    "lsb": 121,
+    "pc": 17,
+    "voice": "CurvedBars"
+  },
+  "Ballroom|Pasodoble1.T558.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "Trombone"
+  },
+  "Ballroom|Quickstep2.T558.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "Trombone"
+  },
+  "Ballroom|Quickstep2.T558.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 2,
+    "pc": 57,
+    "voice": "PopHorns2"
+  },
+  "Ballroom|Rumba2.T558.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 60,
+    "voice": "MutedTrumpet"
+  },
+  "Ballroom|Rumba2.T558.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Ballroom|Samba2.T558.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Classic Events|BaroqueAir.T560.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Classic Events|BaroqueAir.T560.sst|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 120,
+    "voice": "BrazilianKit"
+  },
+  "Classic Events|BaroqueAir.T560.sst|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 79,
+    "voice": "JazzStickKit"
+  },
+  "Classic Events|BaroqueAir.T560.sst|Pad": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 50,
+    "voice": "KinoLargeAmbi"
+  },
+  "Classic Events|BaroqueAir.T560.sst|Phrase 1": {
+    "msb": 8,
+    "lsb": 2,
+    "pc": 57,
+    "voice": "PopHorns2"
+  },
+  "Classic Events|ChristmasBallad.T560.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Classic Events|ChristmasSwing.T560.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 115,
+    "pc": 74,
+    "voice": "ClassicalFlute"
+  },
+  "Classic Events|ChristmasSwing.T560.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 9,
+    "voice": "Celesta"
+  },
+  "Classic Events|Moonlight6-8.T560.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 115,
+    "pc": 74,
+    "voice": "ClassicalFlute"
+  },
+  "Classic Events|Moonlight6-8.T560.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 9,
+    "voice": "Celesta"
+  },
+  "Classic Events|OrchestralMarch.T560.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Classic Events|OrchestralPolka.T560.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Classic Events|OrchPopClassics.T560.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Classic Events|OrganHymn.T560.fps|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 75,
+    "voice": "VintageOpenKit"
+  },
+  "Classic Events|OrganHymn.T560.fps|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Classic Events|OrganHymn.T560.fps|Bass": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 18,
+    "voice": "ActiveBassFingHmrOn"
+  },
+  "Classic Events|OrganHymn.T560.fps|Chord 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Classic Events|OrganHymn.T560.fps|Pad": {
+    "msb": 8,
+    "lsb": 4,
+    "pc": 50,
+    "voice": "KinoLargeOctCb"
+  },
+  "Classic Events|OrganHymn.T560.fps|Phrase 1": {
+    "msb": 104,
+    "lsb": 4,
+    "pc": 61,
+    "voice": "OrchHornsFast"
+  },
+  "Classic Events|OrganHymn.T560.fps|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 57,
+    "voice": "Brass"
+  },
+  "Classic Events|RussianWaltz.T560.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 71,
+    "voice": "OrchestralBasson"
+  },
+  "Classic Events|RussianWaltz.T560.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 58,
+    "voice": "SweetTrombone"
+  },
+  "Classic Events|StringAdagio.T560.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 75,
+    "voice": "VintageOpenKit"
+  },
+  "Classic Events|StringAdagio.T560.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 41,
+    "voice": "Classic1stVn"
+  },
+  "Classic Events|StringAdagio.T560.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 58,
+    "voice": "2!                                   SweetTrombone"
+  },
+  "Classic Events|US March.T560.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 74,
+    "voice": "JazzFlute"
+  },
+  "Classic Events|VienneseWaltz.T560.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Country|Bluegrass.T554.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Country|Bluegrass.T554.prs|Pad": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 49,
+    "voice": "JazzViolin"
+  },
+  "Country|Bluegrass.T554.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 26,
+    "voice": "Mandolin"
+  },
+  "Country|CountryHits.T554.prs|Pad": {
+    "msb": 104,
+    "lsb": 42,
+    "pc": 17,
+    "voice": "USDSmile"
+  },
+  "Country|CountryShuffle1.T554.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 45,
+    "voice": "PopPercKit"
+  },
+  "Country|CountryShuffle1.T554.prs|Pad": {
+    "msb": 8,
+    "lsb": 62,
+    "pc": 4,
+    "voice": "PedalSteel"
+  },
+  "Country|CountryShuffle1.T554.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 25,
+    "pc": 28,
+    "voice": "PedalSteel"
+  },
+  "Country|CountrySwingBallad.T554.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Country|CountrySwingBallad.T554.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Country|CountryWaltz.T554.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Country|CountryWaltz.T554.prs|Pad": {
+    "msb": 8,
+    "lsb": 62,
+    "pc": 4,
+    "voice": "PedalSteel"
+  },
+  "Country|CountryWaltz.T554.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Country|Hoedown.T554.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Country|Hoedown.T554.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "Country|NashvilleBallad2.T554.prs|Pad": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 49,
+    "voice": "SmallStrings"
+  },
+  "Country|NashvilleBreakPop.T554.prs|Pad": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "Country|NashvilleBreakPop.T554.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 22,
+    "pc": 1,
+    "voice": "C7 StudioGrand"
+  },
+  "Country|NashvillePop.T554.prs|Pad": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "Country|PopBluegrass.T554.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 10,
+    "pc": 4,
+    "voice": "60sVintage"
+  },
+  "Country|PopBluegrass.T554.prs|Pad": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "Country|PopBluegrass.T554.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 106,
+    "voice": "Banjo"
+  },
+  "Country|PopBluegrass.T554.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 4,
+    "voice": "50sVintagePick"
+  },
+  "Dance|DreamDance.T551.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 31,
+    "voice": "DistortionGuitar"
+  },
+  "Dance|EDM Anthem.T551.prs|Chord 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "Bass&Lead"
+  },
+  "Dance|TrancePop.T551.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 9,
+    "voice": "NoisesKit"
+  },
+  "Dance|TrancePop.T551.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 123,
+    "voice": "TranyNoise"
+  },
+  "Easy Listening|40sSwingBallad.T556.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Easy Listening|40sSwingBallad.T556.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 4,
+    "voice": "SingleCoilGuitar"
+  },
+  "Easy Listening|40sSwingBallad.T556.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PinchyChordz"
+  },
+  "Easy Listening|70sPopDuo2.T556.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Easy Listening|AngelSun.T556.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Easy Listening|AngelSun.T556.prs|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 79,
+    "voice": "JazzStickKit"
+  },
+  "Easy Listening|AngelSun.T556.prs|Bass": {
+    "msb": 8,
+    "lsb": 5,
+    "pc": 18,
+    "voice": "ActiveBassFingSlap"
+  },
+  "Easy Listening|AngelSun.T556.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 8,
+    "pc": 5,
+    "voice": "VintageEP"
+  },
+  "Easy Listening|AngelSun.T556.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Easy Listening|CloudyBay.T556.prs|Rhythm 2": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 9,
+    "voice": "NoiseKit"
+  },
+  "Easy Listening|CloudyBay.T556.prs|Bass": {
+    "msb": 8,
+    "lsb": 5,
+    "pc": 18,
+    "voice": "ActiveBassFinfSlap"
+  },
+  "Easy Listening|CloudyBay.T556.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 49,
+    "voice": "KinoSmall"
+  },
+  "Easy Listening|DreamyBallad.T556.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Easy Listening|DreamyBallad.T556.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Easy Listening|EasyPop.T556.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 47,
+    "voice": "OrchestralHarp"
+  },
+  "Easy Listening|Orchestral6-8.T556.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 47,
+    "voice": "OrchestralHarp"
+  },
+  "Easy Listening|OrchestralSwing2.T556.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 1,
+    "voice": "CFX ConcertGrand"
+  },
+  "Easy Listening|OrchestralSwing2.T556.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 58,
+    "voice": "SweetTrombone"
+  },
+  "Easy Listening|OrchestralSwing2.T556.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 47,
+    "voice": "OrchestralHarp"
+  },
+  "Easy Listening|OrganSwing.T556.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 77,
+    "voice": "JazzBrushExpanded"
+  },
+  "Easy Listening|OrganSwing.T556.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Easy Listening|Play4Sofa.T556.prs|Rhythm 2": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 9,
+    "voice": "NoisesKit"
+  },
+  "Easy Listening|Tijuana.T556.prs|Pad": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 13,
+    "voice": "Marimba"
+  },
+  "Easy Listening|Tijuana.T556.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "Trombone"
+  },
+  "Entertainer|ElectroSchlager.T553.prs|Bass": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 40,
+    "voice": "SyntBass2"
+  },
+  "Entertainer|ElectroSchlager.T553.prs|Chord 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 2,
+    "voice": "BrightPiano"
+  },
+  "Entertainer|ElectroSchlager.T553.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 18,
+    "voice": "PerccussiveOrgan1"
+  },
+  "Entertainer|FantasyFox.T553.prs|Bass": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 40,
+    "voice": "SynthBass2"
+  },
+  "Entertainer|GermanRock.T553.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 37,
+    "pc": 18,
+    "voice": "PercussiveOrgan2"
+  },
+  "Entertainer|MalleDiscoKing.T553.prs|Bass": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 40,
+    "voice": "SynthBass2"
+  },
+  "Entertainer|PartyArena.T553.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 9,
+    "voice": "NoisesKit"
+  },
+  "Entertainer|PartyPolka.T553.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 5,
+    "pc": 82,
+    "voice": "TrancePerc"
+  },
+  "Entertainer|RumbaIsland.T553.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 5,
+    "pc": 82,
+    "voice": "TrancePerc"
+  },
+  "Entertainer|RumbaIsland.T553.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 91,
+    "voice": "HandsUp!"
+  },
+  "Entertainer|SchlagerPop.T553.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 91,
+    "voice": "HandsUp!"
+  },
+  "Jazz|AcousticJazz.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|AcousticJazz.T555.sst|Chord 1": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 1,
+    "voice": "CFX ConcertGrand"
+  },
+  "Jazz|AcousticJazz.T555.sst|Pad": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 90,
+    "voice": "DarkFatSaw"
+  },
+  "Jazz|AcousticJazz.T555.sst|Phrase 1": {
+    "msb": 104,
+    "lsb": 6,
+    "pc": 89,
+    "voice": "BalladComp"
+  },
+  "Jazz|AcousticJazz.T555.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 91,
+    "voice": "HandsUp!"
+  },
+  "Jazz|BigBandCrooner.T555.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitar"
+  },
+  "Jazz|BigBandCrooner.T555.prs|Pad": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 90,
+    "voice": "DarkFatSaw"
+  },
+  "Jazz|BigBandCrooner.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 91,
+    "voice": "HandsUp!"
+  },
+  "Jazz|BigBandFast1.T555.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 45,
+    "voice": "PopLatinKit2"
+  },
+  "Jazz|BigBandFast1.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 91,
+    "voice": "HandsUp!"
+  },
+  "Jazz|BigBandJazz.T555.sst|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 45,
+    "voice": "PopLatinKit2"
+  },
+  "Jazz|BigBandJazz.T555.sst|Chord 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Jazz|BigBandMedium.T555.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 45,
+    "voice": "PopLatinKit2"
+  },
+  "Jazz|BigBandMedium.T555.prs|Pad": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Jazz|BigBandShuffle.T555.sst|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Jazz|CoolJazzBallad.T555.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Jazz|CoolJazzBallad.T555.prs|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 77,
+    "voice": "JazzBrushExpanded"
+  },
+  "Jazz|CoolJazzBallad.T555.prs|Chord 1": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 1,
+    "voice": "CFX ConcertGrand"
+  },
+  "Jazz|CoolJazzBallad.T555.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitar"
+  },
+  "Jazz|CoolJazzBallad.T555.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Jazz|CoolJazzBallad.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 68,
+    "voice": "BaritoneSax1"
+  },
+  "Jazz|CoolJazzClub.T555.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Jazz|CoolJazzClub.T555.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitar"
+  },
+  "Jazz|CoolJazzClub.T555.prs|Pad": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 49,
+    "voice": "KinoSmallAmbi"
+  },
+  "Jazz|CoolJazzClub.T555.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Jazz|CoolJazzClub.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 68,
+    "voice": "BaritoneSax1"
+  },
+  "Jazz|Dixieland.T555.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Jazz|Dixieland.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Jazz|FrenchJazz.T555.prs|Pad": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 65,
+    "voice": "Trumpet"
+  },
+  "Jazz|FrenchJazz.T555.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 72,
+    "voice": "GermanClarinet"
+  },
+  "Jazz|FrenchJazz.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Jazz|InstrumentalJazz.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 76,
+    "voice": "JazzBrushKitComp"
+  },
+  "Jazz|InstrumentalJazz.T555.sst|Chord 1": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitar"
+  },
+  "Jazz|InstrumentalJazz.T555.sst|Chord 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 1,
+    "voice": "NylonGuitar"
+  },
+  "Jazz|InstrumentalJazz.T555.sst|Pad": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 65,
+    "voice": "Trumpet"
+  },
+  "Jazz|InstrumentalJazz.T555.sst|Phrase 1": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 72,
+    "voice": "GermanClarinet"
+  },
+  "Jazz|InstrumentalJazz.T555.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Jazz|MediumJazzWaltz.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 76,
+    "voice": "JazzBrushKitComp"
+  },
+  "Jazz|MediumJazzWaltz.T555.sst|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 77,
+    "voice": "JazzBrushExpanded"
+  },
+  "Jazz|MediumJazzWaltz.T555.sst|Chord 1": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 1,
+    "voice": "CFX ConcertGrand"
+  },
+  "Jazz|MediumJazzWaltz.T555.sst|Chord 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitar"
+  },
+  "Jazz|MediumJazzWaltz.T555.sst|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Jazz|MediumJazzWaltz.T555.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Jazz|MediumJazzWaltz.T555.sst|Pad": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 65,
+    "voice": "Trumpet"
+  },
+  "Jazz|OrchBigBand1.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 76,
+    "voice": "JazzBrushKitComp"
+  },
+  "Jazz|OrchBigBand1.T555.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitar"
+  },
+  "Jazz|OrchBigBand2.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 76,
+    "voice": "JazzBrushKitComp"
+  },
+  "Jazz|OrchBigBand2.T555.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Jazz|Ragtime.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 76,
+    "voice": "JazzBrushKitComp"
+  },
+  "Jazz|Ragtime.T555.prs|Pad": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Jazz|Ragtime.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Jazz|SlowJazzWaltz.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 76,
+    "voice": "JazzBrushKitComp"
+  },
+  "Jazz|SlowJazzWaltz.T555.prs|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 77,
+    "voice": "JazzBrushExpanded"
+  },
+  "Jazz|SlowJazzWaltz.T555.prs|Chord 1": {
+    "msb": 104,
+    "lsb": 22,
+    "pc": 1,
+    "voice": "C7 StudioGrand"
+  },
+  "Jazz|SlowJazzWaltz.T555.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitat"
+  },
+  "Jazz|SlowJazzWaltz.T555.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 75,
+    "voice": "ClassicalFlute"
+  },
+  "Jazz|SlowJazzWaltz.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "MellowHarp"
+  },
+  "Jazz|Swingin'BigBand.T555.sst|Pad": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 50,
+    "voice": "KinoLargeAmbi"
+  },
+  "Jazz|Swingin'BigBand.T555.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Latin|BossaBrazil.T557.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Latin|BossaBrazil.T557.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Latin|Guajira.T557.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Latin|Guajira.T557.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 121,
+    "voice": "PopHooLegato2"
+  },
+  "Latin|LoungeBossa.T557.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Latin|LoungeBossa.T557.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 121,
+    "voice": "PopHooLegato2"
+  },
+  "Latin|PopBossa.T557.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 58,
+    "voice": "SweetTrombone"
+  },
+  "Movie Show|70sTV Theme.T559.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 58,
+    "voice": "SweetTrombone"
+  },
+  "Movie Show|80sDetective.T559.prs|Chord 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 5,
+    "voice": "ElectricPiano"
+  },
+  "Movie Show|80sMovieBallad.T559.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 10,
+    "pc": 3,
+    "voice": "CP80 ElectricPiano"
+  },
+  "Movie Show|80sMovieBallad.T559.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 127,
+    "pc": 82,
+    "voice": "PunchyHook"
+  },
+  "Movie Show|AnimationFantasy.T559.prs|Bass": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 46,
+    "voice": "PizzicatoStrings"
+  },
+  "Movie Show|AnimationFantasy.T559.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Movie Show|CultKidsTV.T559.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Movie Show|CultKidsTV.T559.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 10,
+    "pc": 3,
+    "voice": "CP80 ElectricGrand"
+  },
+  "Movie Show|CultKidsTV.T559.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 127,
+    "pc": 82,
+    "voice": "PunchyHook"
+  },
+  "Movie Show|EtherealMovie.T559.fps|Phrase 2": {
+    "msb": 0,
+    "lsb": 127,
+    "pc": 83,
+    "voice": "PunchyHook"
+  },
+  "Movie Show|EtherealVoices.T559.fps|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "Movie Show|EtherealVoices.T559.fps|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 77,
+    "voice": "JazzBrushExpanded"
+  },
+  "Movie Show|EtherealVoices.T559.fps|Phrase 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 77,
+    "voice": "JazzBrushExpanded"
+  },
+  "Movie Show|It'sShowtime.T559.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Movie Show|It'sShowtime.T559.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 127,
+    "pc": 82,
+    "voice": "PunchyHook"
+  },
+  "Movie Show|MovieHorns.T559.fps|Bass": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 44,
+    "voice": "SeattleBasses"
+  },
+  "Movie Show|MovieSoundtrack.T559.prs|Chord 1": {
+    "msb": 104,
+    "lsb": 3,
+    "pc": 58,
+    "voice": "OrchTrombones"
+  },
+  "Movie Show|MovieSwing1.T559.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Movie Show|MovieSwing2.T559.sst|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "Trombone"
+  },
+  "Movie Show|MovieSwing2.T559.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Movie Show|OnBroadway.T559.fps|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "Trombone"
+  },
+  "Movie Show|OnBroadway.T559.fps|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 61,
+    "voice": "OrchestralHorns"
+  },
+  "Movie Show|RomanticMovie.T559.fps|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Movie Show|RomanticMovie.T559.fps|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 61,
+    "voice": "OrchestralHorns"
+  },
+  "Movie Show|Sci-FiMarch.T559.prs|Rhythm 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 48,
+    "voice": "Timpani"
+  },
+  "Movie Show|Sci-FiMarch.T559.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Movie Show|TapDanceSwing.T559.prs|Rhythm 1": {
+    "msb": 64,
+    "lsb": 0,
+    "pc": 101,
+    "voice": "FootSteps"
+  },
+  "Movie Show|WildWest.T559.prs|Rhythm 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 48,
+    "voice": "Timpani"
+  },
+  "Oldies|60sVintageRock.T550.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 3,
+    "pc": 59,
+    "voice": "OrchTrombones"
+  },
+  "Pop|PowerPopBallad.T547.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 3,
+    "pc": 41,
+    "voice": "Classic2ndVn"
+  },
+  "Pop|PowerPopBallad.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 3,
+    "pc": 58,
+    "voice": "OrchTrombones"
+  },
+  "RUB|70sChartSoul.T552.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 82,
+    "voice": "FunkBaritoneSax"
+  },
+  "RUB|80sGrooveBallad.T552.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 82,
+    "voice": "FunkBaritoneSax"
+  },
+  "RUB|Classic16Beat.T552.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 82,
+    "voice": "FunkBaritoneSax"
+  },
+  "RUB|LovelyShuffle.T552.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 82,
+    "voice": "FunkBaritoneSax"
+  },
+  "RUB|R&B Shuffle.T552.sst|Pad": {
+    "msb": 104,
+    "lsb": 4,
+    "pc": 17,
+    "voice": "RichBars"
+  },
+  "RUB|R&B Shuffle.T552.sst|Phrase 2": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 82,
+    "voice": "FunkBaritoneSax"
+  },
+  "RUB|R&B SoulBallad.T552.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 82,
+    "voice": "FunkBaritoneSax"
+  },
+  "RUB|SoulShuffle.T552.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "RUB|SoulShuffle.T552.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 80,
+    "pc": 82,
+    "voice": "FunkBaritoneSax"
+  },
+  "RUB|SwingSoul.T552.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Retro Pop|70sFrenchHit.T549.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "Retro Pop|80sBoyBand.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 61,
+    "voice": "SymphonyHornsOct"
+  },
+  "Retro Pop|80sEuroPop.T549.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 22,
+    "pc": 1,
+    "voice": "C7 StudioGrand"
+  },
+  "Retro Pop|80sEuroPop.T549.prs|Pad": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "WarmPaf"
+  },
+  "Retro Pop|80sMonsterHit.T549.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 77,
+    "voice": "BlownBottle"
+  },
+  "Retro Pop|80sPianoBallad.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 39,
+    "voice": "80sFM Metal ass"
+  },
+  "Retro Pop|80sSynthDuo.T549.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 56,
+    "voice": "OtchestraHit"
+  },
+  "Retro Pop|80sSynthDuo.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 39,
+    "voice": "80sFM MetalBoss"
+  },
+  "Retro Pop|PhillyDisco.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 39,
+    "voice": "80sFM MetalBass"
+  },
+  "Trad Folk|AlpenLand.T561.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 67,
+    "voice": "80sPopKit"
+  },
+  "Trad Folk|AlpenLand.T561.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "Trad Folk|BohemianWaltz.T561.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 67,
+    "voice": "80sPopKit"
+  },
+  "Trad Folk|BohemianWaltz.T561.prs|Pad": {
+    "msb": 0,
+    "lsb": 119,
+    "pc": 57,
+    "voice": "Cornet"
+  },
+  "Trad Folk|BrassBand.T561.fps|Chord 2": {
+    "msb": 0,
+    "lsb": 119,
+    "pc": 57,
+    "voice": "Cornet"
+  },
+  "Trad Folk|BrassBand.T561.fps|Phrase 1": {
+    "msb": 0,
+    "lsb": 118,
+    "pc": 57,
+    "voice": "Flugelhorn"
+  },
+  "Trad Folk|CelticDance.T561.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 112,
+    "voice": "Shanai"
+  },
+  "Trad Folk|CelticDance.T561.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 18,
+    "voice": "Active BassFingHmrOn"
+  },
+  "Trad Folk|GermanMarch1.T561.prs|Chord 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Trad Folk|GermanMarch1.T561.prs|Pad": {
+    "msb": 104,
+    "lsb": 4,
+    "pc": 61,
+    "voice": "OrchHornsFast"
+  },
+  "Trad Folk|GermanMarch1.T561.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Trad Folk|GermanMarch2.T561.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "Trad Folk|GermanWaltz.T561.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 65,
+    "voice": "Trumpet"
+  },
+  "Trad Folk|GermanWaltz.T561.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 10,
+    "voice": "Glockenspiel"
+  },
+  "Trad Folk|IrishDance.T561.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 36,
+    "voice": "ArabicKit"
+  },
+  "Trad Folk|IrishDance.T561.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 10,
+    "voice": "Glockenspiel"
+  },
+  "Trad Folk|ItalianMazurka.T561.prs|Pad": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Trad Folk|ItalianMazurka.T561.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 4,
+    "pc": 50,
+    "voice": "KinoLargeOctCb"
+  },
+  "Trad Folk|ItalianMazurka.T561.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 10,
+    "voice": "Glockenspiel"
+  },
+  "Trad Folk|ItalianWaltz.T561.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Trad Folk|ItalianWaltz.T561.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 10,
+    "voice": "Glockenspiel"
+  },
+  "Trad Folk|MariachiWaltz.T561.prs|Bass": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 33,
+    "voice": "AcousticBass"
+  },
+  "Trad Folk|MariachiWaltz.T561.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 10,
+    "voice": "Glockenspiel"
+  },
+  "Trad Folk|MexicanDance.T561.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 10,
+    "voice": "Glockenspiel"
+  },
+  "Trad Folk|MexicanDance.T561.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "Trad Folk|OberkrainerPolka2.T561.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "Trad Folk|OberkrainerPolka2.T561.prs|Chord 1": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 1,
+    "voice": "NylonGuitar"
+  },
+  "Trad Folk|OberkrainerPolka2.T561.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 3,
+    "voice": "12StringGuitat"
+  },
+  "Trad Folk|OberkrainerPolka2.T561.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 22,
+    "voice": "Accordion"
+  },
+  "Trad Folk|OberkrainerPolka2.T561.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 22,
+    "voice": "Steirische"
+  },
+  "Trad Folk|OberkrainerPolka2.T561.prs|Pad": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 33,
+    "voice": "AcousticBass"
+  },
+  "Trad Folk|OberkrainerPolka3.T561.prs|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Trad Folk|OberkrainerPolka3.T561.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 22,
+    "voice": "Accordion"
+  },
+  "Trad Folk|OberkrainerPolka3.T561.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 22,
+    "voice": "Steirische"
+  },
+  "Trad Folk|OberkrainerWaltz2.T561.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "Trad Folk|OberkrainerWaltz2.T561.prs|Bass": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 59,
+    "voice": "BaritineHorn"
+  },
+  "Trad Folk|OberkrainerWaltz2.T561.prs|Pad": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 33,
+    "voice": "AcousticBass"
+  },
+  "Trad Folk|OberkrainerWaltz2.T561.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 22,
+    "voice": "TuttiAccordion"
+  },
+  "Trad Folk|OberkrainerWaltz2.T561.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 2,
+    "voice": "Steirische"
+  },
+  "Trad Folk|ScottishJig.T561.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 92,
+    "voice": "AcousticKit"
+  },
+  "Trad Folk|ScottishJig.T561.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 118,
+    "pc": 22,
+    "voice": "Steirische"
+  },
+  "Trad Folk|ScottishPolka.T561.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "Trad Folk|ScottishPolka.T561.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 22,
+    "voice": "Steirische"
+  },
+  "Trad Folk|ScottishReel.T561.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "Trad Folk|ScottishReel.T561.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 22,
+    "voice": "Steirische"
+  },
+  "Trad Folk|ScottishWaltz.T561.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 81,
+    "pc": 109,
+    "voice": "IrishPipesDance"
+  },
+  "Trad Folk|Sirtaki.T561.prs|Pad": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 16,
+    "voice": "Dulcimer"
+  },
+  "SX900|90sAussiePop.T547.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 79,
+    "voice": "VintageMutedKit"
+  },
+  "SX900|FastCha-Cha.T557.prs|Chord 2": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 74,
+    "voice": "JazzFlute"
+  },
+  "SX900|ReggaetonSlowJam.T547.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 57,
+    "voice": "Brass"
+  },
+  "SX900|UK FolkPop.T547.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 41,
+    "voice": "Classic1stVn"
+  },
+  "SX900|UK FolkPop.T547.prs|Pad": {
+    "msb": 104,
+    "lsb": 3,
+    "pc": 41,
+    "voice": "Classic2ndVn"
+  },
+  "SX900|UK FolkPop.T547.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 3,
+    "pc": 41,
+    "voice": "Classic2ndVn"
+  },
+  "SX900|UK FolkPop.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 43,
+    "voice": "ClassicCello"
+  },
+  "T5 Style|80sSynthDisco.T161.prs|Pad": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 63,
+    "voice": "SynthBrass1"
+  },
+  "T5 Style|80sSynthDisco.T161.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 3,
+    "voice": "El.GrandPiano"
+  },
+  "T5 Style|BandaPolka.T171.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 60,
+    "voice": "AnalogT9Kit"
+  },
+  "T5 Style|BandaPolka.T171.sst|Chord 1": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 58,
+    "voice": "SweetTrombone"
+  },
+  "T5 Style|BandaPolka.T171.sst|Pad": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "T5 Style|BandaPolka.T171.sst|Phrase 2": {
+    "msb": 0,
+    "lsb": 115,
+    "pc": 57,
+    "voice": "Trumpet"
+  },
+  "T5 Style|BandaVals.T171.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 60,
+    "voice": "AnalogT9Kit"
+  },
+  "T5 Style|BandaVals.T171.prs|Chord 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "T5 Style|BandaVals.T171.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 115,
+    "pc": 57,
+    "voice": "Trumpet"
+  },
+  "T5 Style|BaroqueConcerto.T150.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 60,
+    "voice": "AnalogT9Kit"
+  },
+  "T5 Style|BaroqueConcerto.T150.sst|Rhythm 2": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 49,
+    "voice": "SymphonyKit"
+  },
+  "T5 Style|BaroqueConcerto.T150.sst|Phrase 2": {
+    "msb": 0,
+    "lsb": 115,
+    "pc": 57,
+    "voice": "Trumpet"
+  },
+  "T5 Style|Bebop.T157.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 60,
+    "voice": "AnalogT9Kit"
+  },
+  "T5 Style|Bebop.T157.sst|Bass": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 17,
+    "voice": "AcousticBass"
+  },
+  "T5 Style|Bebop.T157.sst|Chord 1": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitar"
+  },
+  "T5 Style|Bebop.T157.sst|Chord 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 1,
+    "voice": "UprightPiano"
+  },
+  "T5 Style|Bebop.T157.sst|Pad": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 49,
+    "voice": "ClassicalStrings"
+  },
+  "T5 Style|Bebop.T157.sst|Phrase 1": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "T5 Style|Bebop.T157.sst|Phrase 2": {
+    "msb": 0,
+    "lsb": 115,
+    "pc": 57,
+    "voice": "Trumpet"
+  },
+  "T5 Style|BigBandMambo.T158.sst|Chord 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "T5 Style|BigBandMed2.T157.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "T5 Style|BigBandMed2.T157.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 41,
+    "voice": "CubanKit"
+  },
+  "T5 Style|BigBandSalsa.T158.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "T5 Style|BigBandSamba.T158.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 2,
+    "pc": 57,
+    "voice": "PopHorns2"
+  },
+  "T5 Style|Bluegrass.T151.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 111,
+    "voice": "Fiddle"
+  },
+  "T5 Style|Bomba2.T158.sst|Chord 2": {
+    "msb": 0,
+    "lsb": 115,
+    "pc": 1,
+    "voice": "ConcertGrand"
+  },
+  "T5 Style|Bomba2.T158.sst|Pad": {
+    "msb": 0,
+    "lsb": 115,
+    "pc": 28,
+    "voice": "PedalSteel"
+  },
+  "T5 Style|Bomba2.T158.sst|Phrase 1": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 74,
+    "voice": "JazzFlute"
+  },
+  "T5 Style|Bomba2.T158.sst|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 111,
+    "voice": "Fiddle"
+  },
+  "T5 Style|BrassBand.S747.prs|Chord 1": {
+    "msb": 0,
+    "lsb": 119,
+    "pc": 57,
+    "voice": "Cornet"
+  },
+  "T5 Style|BrassBand.S747.prs|Chord 2": {
+    "msb": 0,
+    "lsb": 118,
+    "pc": 57,
+    "voice": "Flugelhorn"
+  },
+  "T5 Style|BrassBand.S747.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "T5 Style|Caribbean.T158.prs|Pad": {
+    "msb": 0,
+    "lsb": 110,
+    "pc": 17,
+    "voice": "USDSmile"
+  },
+  "T5 Style|CaribbeanRock.T158.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 115,
+    "voice": "SteelDrums"
+  },
+  "T5 Style|CelticTrance.T152.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 4,
+    "voice": "50sVintagePick"
+  },
+  "T5 Style|CelticTrance.T152.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 115,
+    "voice": "SteelDrums"
+  },
+  "T5 Style|CelticXmas.T156.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 115,
+    "voice": "StellDrums"
+  },
+  "T5 Style|ChristmasShuffle.T156.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "T5 Style|ChristmasShuffle.T156.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 115,
+    "voice": "SteelDrums"
+  },
+  "T5 Style|ChristmasSwing2.T156.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 67,
+    "pc": 99,
+    "voice": "ChtistmasBells"
+  },
+  "T5 Style|ChristmasSwing2.T156.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 2,
+    "voice": "StandardKit2"
+  },
+  "T5 Style|ClassicalMenuet.T150.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 2,
+    "voice": "StandardKit2"
+  },
+  "T5 Style|ClassicalMenuet.T150.sst|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "T5 Style|ClassicalMenuet.T150.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 10,
+    "voice": "Glockenspiel"
+  },
+  "T5 Style|ClassicalSerenad.T150.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 2,
+    "voice": "StandardKit2"
+  },
+  "T5 Style|ClassicalSerenad.T150.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "T5 Style|ClassicalSerenad.T150.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 69,
+    "voice": "OrchestralOboe"
+  },
+  "T5 Style|ClassicPianoBld.T160.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "T5 Style|ClassicPianoBld.T160.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 69,
+    "voice": "OrchestralOboe"
+  },
+  "T5 Style|CountryWaltz.T151.prs|Bass": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 34,
+    "voice": "FingerBass"
+  },
+  "T5 Style|Danzon.T158.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 4,
+    "voice": "SingleCoilGuitar"
+  },
+  "T5 Style|EuroHipHop.T155.prs|Pad": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 50,
+    "voice": "SeattleStrings"
+  },
+  "T5 Style|French50s.T163.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "T5 Style|Garage.T152.prs|Chord 1": {
+    "msb": 104,
+    "lsb": 6,
+    "pc": 5,
+    "voice": "SuitcaseHard"
+  },
+  "T5 Style|Garage.T152.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 57,
+    "voice": "Brass"
+  },
+  "T5 Style|IrishHymn2.S942.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "T5 Style|IrishHymn2.S942.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "T5 Style|ItalianPolka.S749.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 49,
+    "voice": "SymphonyKit"
+  },
+  "T5 Style|ItalianPolka.S749.prs|Pad": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "T5 Style|JazzClub.T157.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 49,
+    "voice": "SymphonyKit"
+  },
+  "T5 Style|JazzClub.T157.prs|Pad": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "T5 Style|Modern16BtBld.T160.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 72,
+    "voice": "GermanClarinet"
+  },
+  "T5 Style|ModernJazzBld.T157.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "PowerKit1"
+  },
+  "T5 Style|ModernJazzBld.T157.prs|Chord 1": {
+    "msb": 0,
+    "lsb": 122,
+    "pc": 1,
+    "voice": "ConcertGrand"
+  },
+  "T5 Style|ModernJazzBld.T157.prs|Chord 2": {
+    "msb": 0,
+    "lsb": 122,
+    "pc": 1,
+    "voice": "ConcertGrand"
+  },
+  "T5 Style|ModernJazzBld.T157.prs|Pad": {
+    "msb": 8,
+    "lsb": 100,
+    "pc": 106,
+    "voice": "PopHoo"
+  },
+  "T5 Style|ModernJazzBld.T157.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 2,
+    "pc": 4,
+    "voice": "SolidGuitar2"
+  },
+  "T5 Style|ModernJazzBld.T157.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 72,
+    "voice": "GermanClarinet"
+  },
+  "T5 Style|MoonlightBallad.T157.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "PowerKit1"
+  },
+  "T5 Style|MoonlightBallad.T157.prs|Pad": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 58,
+    "voice": "BrightTrombone"
+  },
+  "T5 Style|MoonlightBallad.T157.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 60,
+    "voice": "MutedTrumpet"
+  },
+  "T5 Style|MoonlightBallad.T157.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 72,
+    "voice": "JazzClarinet"
+  },
+  "T5 Style|Norteno.T171.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "PowerKit2"
+  },
+  "T5 Style|Norteno.T171.prs|Bass": {
+    "msb": 0,
+    "lsb": 0,
+    "pc": 35,
+    "voice": "PickBass"
+  },
+  "T5 Style|Norteno.T171.prs|Pad": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 58,
+    "voice": "SweetTrombone"
+  },
+  "T5 Style|OberPolka2.S748.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "PowerKit1"
+  },
+  "T5 Style|OberPolka2.S748.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 72,
+    "voice": "GermanClarinet"
+  },
+  "T5 Style|OberPolka2.S748.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 65,
+    "voice": "Trumpet"
+  },
+  "T5 Style|OberWalzer2.S748.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 72,
+    "voice": "GermanClarinet"
+  },
+  "T5 Style|OrchestralBallad.T153.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 1,
+    "voice": "StandardKit"
+  },
+  "T5 Style|OrchestralBallad.T153.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 12,
+    "voice": "Vibraphone"
+  },
+  "T5 Style|OrchestralBolero.T150.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "T5 Style|OrchestralBossa.T158.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 74,
+    "voice": "OrchestralFlute"
+  },
+  "T5 Style|OrchestralBossa.T158.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 61,
+    "voice": "SymphonyHorns"
+  },
+  "T5 Style|OrientalPop.T160.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 36,
+    "voice": "ArabicKit"
+  },
+  "T5 Style|OrientalPop.T160.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 61,
+    "voice": "SymphonyHorns"
+  },
+  "T5 Style|RomanticBallet.T150.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 36,
+    "voice": "ArabicKit"
+  },
+  "T5 Style|RomanticBallet.T150.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 114,
+    "pc": 24,
+    "voice": "TangoAccordion"
+  },
+  "T5 Style|ScandHambo.T169.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 36,
+    "voice": "ArabicKit"
+  },
+  "T5 Style|ScandHambo.T169.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "T5 Style|SwingWaltz.T406.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "T5 Style|Toccata.T150.prs|Bass": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 20,
+    "voice": "FretlessBass"
+  },
+  "T5 Style|Toccata.T150.prs|Chord 1": {
+    "msb": 0,
+    "lsb": 105,
+    "pc": 20,
+    "voice": "GrandJeu"
+  },
+  "T5 Style|Toccata.T150.prs|Chord 2": {
+    "msb": 0,
+    "lsb": 106,
+    "pc": 20,
+    "voice": "FondsEtAnches"
+  },
+  "T5 Style|Toccata.T150.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 5,
+    "pc": 2,
+    "voice": "SteelGuitarTwin1"
+  },
+  "T5 Style|Toccata.T150.prs|Pad": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 50,
+    "voice": "SeattleStrings"
+  },
+  "T5 Style|Toccata.T150.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "T5 Style|WorshipIrishRk.T154.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 5,
+    "pc": 2,
+    "voice": "SteelGuitarTwin1"
+  },
+  "T5 Style|WorshipIrishRk.T154.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "T5 Style|WorshpPowerBld.T154.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 113,
+    "pc": 41,
+    "voice": "Violin"
+  },
+  "SX900|PopMusical.T559.prs|Bass": {
+    "msb": 104,
+    "lsb": 23,
+    "pc": 39,
+    "voice": "Powerdrone"
+  },
+  "SX900|ReggaetonSlowJam.T547.prs|Bass": {
+    "msb": 104,
+    "lsb": 23,
+    "pc": 39,
+    "voice": "Powerdrone"
+  },
+  "Ballroom|EnglishWaltz.T558.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Ballroom|Foxtrot.T558.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Ballroom|OrganQuickstep.T558.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyCordz"
+  },
+  "Ballroom|SlowFoxtrot1.T558.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Ballroom|SlowFoxtrot2.T558.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Ballroom|SlowWaltz.T558.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "PopPercKit"
+  },
+  "Ballroom|SwingFox.T558.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 57,
+    "voice": "PopHorns1"
+  },
+  "Ballroom|SwingFox.T558.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 61,
+    "voice": "OrchestralHorns"
+  },
+  "Ballroom|Tango1.T558.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "Ballroom|TheatreFoxtrot.T558.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "Ballroom|VocalWaltz.T558.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "Classic Events|80sChristmas.T560.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 110,
+    "pc": 67,
+    "voice": "BigBandHorns1"
+  },
+  "Classic Events|GreenFantasia.T560.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "PowerKit1"
+  },
+  "Easy Listening|70sPopDuo1.T556.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 49,
+    "voice": "ClassicalStrings"
+  },
+  "Easy Listening|70sPopDuo1.T556.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 110,
+    "pc": 67,
+    "voice": "BigBandHorns1"
+  },
+  "Easy Listening|MidnightSwing.T556.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 47,
+    "voice": "Popperckit"
+  },
+  "Easy Listening|OrganBossa.T556.prs|Pad": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 50,
+    "voice": "KinoLargeAmbi"
+  },
+  "Entertainer|RockPartyKing.T553.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 47,
+    "voice": "Popperckit"
+  },
+  "Entertainer|RockPartyKing.T553.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 48,
+    "voice": "OrchestralHarp"
+  },
+  "Movie Show|GuitarSerenade.T559.prs|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Movie Show|GuitarSerenade.T559.prs|Chord 1": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 1,
+    "voice": "NylonGuitar"
+  },
+  "Movie Show|GuitarSerenade.T559.prs|Bass": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 17,
+    "voice": "AcousticBass"
+  },
+  "RUB|AcousticBlues.T552.prs|Pad": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 49,
+    "voice": "KinoSmallAmbi"
+  },
+  "RUB|AcousticBlues.T552.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 57,
+    "voice": "Brass"
+  },
+  "RUB|AcousticBlues.T552.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 47,
+    "voice": "OrchestralHarp"
+  },
+  "RUB|BluesShuffleBand.T552.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 47,
+    "voice": "OrchestralHarp"
+  },
+  "RUB|GuitarBlues.T552.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 47,
+    "voice": "OrchestralHarp"
+  },
+  "RUB|JazzFusion.T552.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 47,
+    "voice": "OrchestralHarp"
+  },
+  "Country|AcousticBluegrass.T554.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "Popperckit"
+  },
+  "Country|Country8Beat1.T554.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "Popperckit"
+  },
+  "Country|CountryBallad1.T554.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 3,
+    "voice": "12StringGuitar"
+  },
+  "Country|CountryBlues.T554.sst|Pad": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 106,
+    "voice": "PopHoo"
+  },
+  "Country|CountryRock.T554.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 3,
+    "voice": "12StringGuitar"
+  },
+  "Country|CountryShuffle2.T554.prs|Pad": {
+    "msb": 104,
+    "lsb": 25,
+    "pc": 28,
+    "voice": "PedalSteel"
+  },
+  "Country|CountryStraits.T554.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 16,
+    "pc": 2,
+    "voice": "D&WarmFolkTwin2"
+  },
+  "Country|EasyCountryBallad.T554.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 48,
+    "voice": "PopLazinKit2Comp"
+  },
+  "Country|EasyCountryBallad.T554.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 16,
+    "pc": 2,
+    "voice": "D&WarmFolkTwin2"
+  },
+  "Country|FastCountryBlues.T554.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 48,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Country|FastCountryBlues.T554.prs|Pad": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 50,
+    "voice": "KinoLatgeAmbi"
+  },
+  "Country|NashvilleRock.T554.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 2,
+    "pc": 4,
+    "voice": "SolidGuitar2"
+  },
+  "Country|Pickin'Swing.T554.prs|Pad": {
+    "msb": 8,
+    "lsb": 32,
+    "pc": 114,
+    "voice": "JazzRotarxJS"
+  },
+  "Country|Pickin'Swing.T554.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 17,
+    "pc": 2,
+    "voice": "D&WarmFolkTwin2"
+  },
+  "Jazz|BigBandBallad.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|BigBandCount.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|BigBandCount.T555.sst|Pad": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 121,
+    "voice": "PopHooLegato2"
+  },
+  "Jazz|BigBandCount.T555.sst|Phrase 2": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "Saxysection"
+  },
+  "Jazz|BigBandFast2.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|CoolPianoJazz.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|CoolPianoJazz.T555.sst|Pad": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|CoolPianoJazz.T555.sst|Phrase 2": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|FiveFour.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 19,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|FiveFour.T555.prs|Pad": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|FiveFour.T555.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 4,
+    "pc": 58,
+    "voice": "OrchestralTromboneFast"
+  },
+  "Jazz|FiveFour.T555.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|JazzGuitarClub.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|JazzGuitarClub.T555.sst|Pad": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|JazzOrganBallad.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|JazzOrganBallad.T555.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|JazzOrganCombo.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|JazzOrganGrinder.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|JazzOrganGrinder.T555.sst|Phrase 2": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|ManhattanSwing.T555.sst|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|ManhattanSwing.T555.sst|Chord 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 7,
+    "voice": "JazzGuitar"
+  },
+  "Jazz|ManhattanSwing.T555.sst|Pad": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 17,
+    "voice": "ClassicJazz"
+  },
+  "Jazz|ModernBigBand.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|TradPianoBallad.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|TradPianoBallad.T555.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|TradPianoJazz.T555.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "RockDrumKit"
+  },
+  "Jazz|TradPianoJazz.T555.prs|Pad": {
+    "msb": 0,
+    "lsb": 118,
+    "pc": 17,
+    "voice": "ClassicJazz"
+  },
+  "Jazz|TradPianoJazz.T555.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|TradPianoJazz.T555.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 74,
+    "voice": "FluteSection"
+  },
+  "Jazz|UpTempoSwing.T555.sst|Pad": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 17,
+    "voice": "ClassicJazz"
+  },
+  "Jazz|UpTempoSwing.T555.sst|Phrase 1": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "SaxSection"
+  },
+  "Jazz|UpTempoSwing.T555.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 74,
+    "voice": "FluteSection"
+  },
+  "Latin|CoolBossaNova.T557.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 77,
+    "voice": "JazzBrushExpanded"
+  },
+  "Latin|CoolBossaNova.T557.prs|Phrase 1": {
+    "msb": 0,
+    "lsb": 116,
+    "pc": 67,
+    "voice": "Sax"
+  },
+  "Latin|CoolBossaNova.T557.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 74,
+    "voice": "FluteSection"
+  },
+  "Latin|Bomba.T557.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 74,
+    "voice": "FluteSection"
+  },
+  "Latin|CubanSon.T557.sst|Phrase 1": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 58,
+    "voice": "PopHorns2"
+  },
+  "Latin|CubanSon.T557.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 74,
+    "voice": "FluteSection"
+  },
+  "Latin|GuitarRumba.T557.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 74,
+    "voice": "FluteSection"
+  },
+  "Latin|LiveCumbia.T557.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 74,
+    "voice": "FluteSection"
+  },
+  "Latin|LiveMerengue.T557.prs|Pad": {
+    "msb": 104,
+    "lsb": 26,
+    "pc": 22,
+    "voice": "SuperMusetteBass"
+  },
+  "Latin|PopLatinBallad.T557.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 57,
+    "voice": "PopHorns1"
+  },
+  "Latin|Salsa.T557.sst|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 59,
+    "voice": "SweetTrombone"
+  },
+  "Latin|SambaRio.T557.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 26,
+    "pc": 22,
+    "voice": "SuperMusetteBass"
+  },
+  "Latin|SambaRio.T557.prs|Pad": {
+    "msb": 8,
+    "lsb": 2,
+    "pc": 50,
+    "voice": "KinoLarge"
+  },
+  "Latin|SambaRio.T557.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 59,
+    "voice": "SweetTrombone"
+  },
+  "Latin|TangoFlamencos.T557.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 58,
+    "voice": "PopHorns1"
+  },
+  "Latin|TangoFlamencos.T557.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 117,
+    "pc": 58,
+    "voice": "SweetTrombone"
+  },
+  "Oldies|50sRock&Roll.T550.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 4,
+    "voice": "SingleCoilGuitar"
+  },
+  "Oldies|6-8SlowRock.T550.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 83,
+    "voice": "TenorSax"
+  },
+  "Oldies|60sBritishSoul.T550.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 11,
+    "pc": 2,
+    "voice": "SteelAcousticFinger"
+  },
+  "Oldies|60sBritishSoul.T550.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 83,
+    "voice": "TenorSax"
+  },
+  "Oldies|60sGuitarRock.T550.prs|Pad": {
+    "msb": 8,
+    "lsb": 34,
+    "pc": 30,
+    "voice": "ClassicBars JS"
+  },
+  "Oldies|60sGuitarRock.T550.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 11,
+    "pc": 2,
+    "voice": "SteelAcousticFinger"
+  },
+  "Oldies|60sGuitarRock.T550.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 83,
+    "voice": "TenorSax"
+  },
+  "Oldies|60sOrganBallad.T550.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "Popperckit"
+  },
+  "Oldies|60sOrganBallad.T550.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 83,
+    "voice": "TenorSax"
+  },
+  "Oldies|60sRisingPop.T550.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 4,
+    "voice": "SingleCoilGuitar"
+  },
+  "Oldies|60sRisingPop.T550.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 83,
+    "voice": "TenorSax"
+  },
+  "Oldies|BlueberryBlues.T550.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "Popperckit"
+  },
+  "Oldies|Classic8Beat.T550.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 1,
+    "voice": "UprightPiano"
+  },
+  "Oldies|OldiesRock&Roll.T550.prs|Pad": {
+    "msb": 8,
+    "lsb": 4,
+    "pc": 50,
+    "voice": "KinolargeOctCb"
+  },
+  "Oldies|PianoBoogie.T550.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 1,
+    "voice": "CFX ConcertGrand"
+  },
+  "Oldies|PubPiano.T550.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 1,
+    "voice": "UprightPiano"
+  },
+  "Oldies|PubPiano.T550.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 21,
+    "pc": 1,
+    "voice": "CFX ConcertGrand"
+  },
+  "Oldies|Rock&RollShuffle.T550.prs|Pad": {
+    "msb": 8,
+    "lsb": 4,
+    "pc": 50,
+    "voice": "KinoLargeOctCb"
+  },
+  "Oldies|SingalongDanceBand.T550.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 75,
+    "voice": "VintageOpenKit"
+  },
+  "Oldies|SingalongPiano.T550.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 75,
+    "voice": "VintageOpenKit"
+  },
+  "Oldies|SingalongPiano.T550.prs|Pad": {
+    "msb": 8,
+    "lsb": 4,
+    "pc": 50,
+    "voice": "KinoLargeOctCb"
+  },
+  "Oldies|SingalongPiano.T550.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 121,
+    "pc": 17,
+    "voice": "CurvedBars"
+  },
+  "Oldies|VintageGuitarPop.T550.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 14,
+    "voice": "UkleleThumbDown"
+  },
+  "Oldies|VintageGuitarPop.T550.prs|Phrase 2": {
+    "msb": 0,
+    "lsb": 121,
+    "pc": 17,
+    "voice": "CurvedBars"
+  },
+  "Retro Pop|80sAnalogBallad.T548.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Retro Pop|80sDivaBallad.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Retro Pop|80sSynthBallad.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 25,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Retro Pop|80sSynthPop.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 25,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Retro Pop|GrooveShack.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Retro Pop|SheriffReggae.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Retro Pop|Uptempo8Beat.T549.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Rock|6-8Rock.T548.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Rock|70sHardRock.T548.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Rock|70sShuffleRock.T548.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Rock|70sShuffleRock.T548.sst|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Rock|70sStraightRock.T548.sst|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLazinKit2Comp"
+  },
+  "Rock|70sStraightRock.T548.sst|Chord 2": {
+    "msb": 8,
+    "lsb": 10,
+    "pc": 4,
+    "voice": "60sVintage"
+  },
+  "Rock|80sClassicRock.T548.prs|Pad": {
+    "msb": 0,
+    "lsb": 110,
+    "pc": 18,
+    "voice": "RotarySwitch"
+  },
+  "Rock|HighRoadRock.T548.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 75,
+    "voice": "VintageOpenKit"
+  },
+  "Rock|HighRoadRock.T548.prs|Pad": {
+    "msb": 0,
+    "lsb": 110,
+    "pc": 18,
+    "voice": "RotarySwitch"
+  },
+  "Rock|OrchRockBallad1.T548.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 75,
+    "voice": "VintageOpenKit"
+  },
+  "Rock|PowerRock.T548.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 18,
+    "voice": "VintageOpenKit"
+  },
+  "SX900|80sBrazilianPop.T557.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 5,
+    "voice": "OverdriveGuitar"
+  },
+  "SX900|DiscoSurvival.T549.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 5,
+    "voice": "OverdriveGuitar"
+  },
+  "SX900|IrishPopRock.T547.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 5,
+    "voice": "OverdriveGuitar"
+  },
+  "SX900|UK Soul.T552.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 2,
+    "pc": 4,
+    "voice": "SolidGuitar2"
+  },
+  "SX900|US SingerPop.T547.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 55,
+    "voice": "GospelChoir"
+  },
+  "Trad Folk|Flamenco.T561.prs|Chord 2": {
+    "msb": 8,
+    "lsb": 3,
+    "pc": 1,
+    "voice": "FlamencoGuitar"
+  },
+  "Trad Folk|Flamenco.T561.prs|Pad": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 50,
+    "voice": "LargeStrings"
+  },
+  "Trad Folk|FolkPop.T561.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 50,
+    "voice": "SeattleStrings"
+  },
+  "Trad Folk|FolkPop.T561.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 55,
+    "voice": "Gospelchoir"
+  },
+  "Trad Folk|FolkSongDuo.T561.prs|Pad": {
+    "msb": 104,
+    "lsb": 3,
+    "pc": 90,
+    "voice": "Dark?ight"
+  },
+  "Trad Folk|FolkSongDuo.T561.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 55,
+    "voice": "Gospelchoir"
+  },
+  "Trad Folk|FrenchMusette.T561.prs|Pad": {
+    "msb": 104,
+    "lsb": 3,
+    "pc": 90,
+    "voice": "DarkLight"
+  },
+  "Trad Folk|FrenchMusette.T561.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Trad Folk|FrenchWaltz.T561.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Trad Folk|FrenchWaltz.T561.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 55,
+    "voice": "Gospelchoir"
+  },
+  "Trad Folk|OberkrainerWaltz3.T561.prs|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 70,
+    "voice": "JazzStickKit"
+  },
+  "Trad Folk|OberkrainerWaltz3.T561.prs|Chord 2": {
+    "msb": 104,
+    "lsb": 29,
+    "pc": 22,
+    "voice": "SteirischerBass"
+  },
+  "Trad Folk|OberkrainerWaltz3.T561.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 25,
+    "pc": 22,
+    "voice": "SuperMusette"
+  },
+  "Trad Folk|OberkrainerWaltz3.T561.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 55,
+    "voice": "Gospelchoir"
+  },
+  "Trad Folk|ScandWaltz.T561.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Trad Folk|ScottishStrathspey.T561.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Trad Folk|ScottishStrathspey.T561.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 55,
+    "voice": "Gospelchoir"
+  },
+  "Trad Folk|StubnmusiWaltz.T561.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Trad Folk|StubnmusiWaltz.T561.prs|Rhythm 2": {
+    "msb": 127,
+    "lsb": 8,
+    "pc": 75,
+    "voice": "VintageOpenKit"
+  },
+  "Trad Folk|SwingingMusette.T561.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Trad Folk|SwingingMusette.T561.prs|Pad": {
+    "msb": 104,
+    "lsb": 29,
+    "pc": 22,
+    "voice": "SteirischerBass"
+  },
+  "Trad Folk|ZitherPolka.T561.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 47,
+    "voice": "PopLatinKit2Comp"
+  },
+  "Pop|DivaPowerPop.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Pop|EpicDivaBallad.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 92,
+    "voice": "PunchyChordz"
+  },
+  "Pop|FunkPopRock.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Pop|IrishFolkPop.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Pop|LoveSong.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Pop|SoulfulBallad.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Pop|UnpluggedBallad.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "Pop|UnpluggedBallad.T547.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 0,
+    "pc": 68,
+    "voice": "PopLatinKit1"
+  },
+  "Pop|UnpluggedPop.T547.prs|Bass": {
+    "msb": 8,
+    "lsb": 5,
+    "pc": 18,
+    "voice": "ActiveBassFingSlap"
+  },
+  "Pop|UnpluggedPop.T547.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 4,
+    "voice": "50sVintagePick"
+  },
+  "Pop|UnpluggedPop.T547.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "T5 Style|30sBigBand.T157.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "Popperckit"
+  },
+  "T5 Style|AlpenLand3-4.T411.prs|Rhythm 1": {
+    "msb": 126,
+    "lsb": 8,
+    "pc": 46,
+    "voice": "Popperckit"
+  },
+  "T5 Style|BrazilianSamba.T158.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 47,
+    "voice": "Hackbrett"
+  },
+  "T5 Style|ChartGuitarPop.T160.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "PowerKit1"
+  },
+  "T5 Style|ChartGuitarPop.T160.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 47,
+    "voice": "Hackbrett"
+  },
+  "T5 Style|ChoralSymphony.T150.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "PowerKit1"
+  },
+  "T5 Style|CrocoTwist.T161.sst|Pad": {
+    "msb": 104,
+    "lsb": 1,
+    "pc": 19,
+    "voice": "AllBarsOutSlow"
+  },
+  "T5 Style|Cumbia.T158.sst|Phrase 1": {
+    "msb": 8,
+    "lsb": 6,
+    "pc": 4,
+    "voice": "59sVintagePick"
+  },
+  "T5 Style|Cumbia.T158.sst|Phrase 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 1,
+    "voice": "UprightPiano"
+  },
+  "T5 Style|DeepHousePop.T152.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 1,
+    "voice": "UprightPiano"
+  },
+  "T5 Style|DiscoTeens.T161.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 1,
+    "voice": "UprightPiano"
+  },
+  "T5 Style|EasyCountry2.T151.prs|Phrase 1": {
+    "msb": 104,
+    "lsb": 4,
+    "pc": 91,
+    "voice": "BrightPadTrance"
+  },
+  "T5 Style|EasyCountry2.T151.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 13,
+    "pc": 1,
+    "voice": "UprightPiano"
+  },
+  "T5 Style|EPBallad.T160.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 14,
+    "pc": 1,
+    "voice": "UprightPiano"
+  },
+  "T5 Style|FingerPickin'.T151.prs|Pad": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "VP Soft"
+  },
+  "T5 Style|HullyGully.S745.prs|Pad": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "VP Soft"
+  },
+  "T5 Style|ItalianTango.S749.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "T5 Style|ItalianTango.S749.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 2,
+    "voice": "SteelAcousticPick"
+  },
+  "T5 Style|JazzClub.T157.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 58,
+    "voice": "PopHorns1"
+  },
+  "T5 Style|JazzClub.T157.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 2,
+    "voice": "SteelAcousticPick"
+  },
+  "T5 Style|JazzWaltzFast.T157.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 90,
+    "voice": "AcousticKit"
+  },
+  "T5 Style|JazzWaltzFast.T157.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 57,
+    "voice": "PopHorns1"
+  },
+  "T5 Style|JazzWaltzFast.T157.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 2,
+    "voice": "SteelAcousticPick"
+  },
+  "T5 Style|JerseyPop.T160.prs|Phrase 2": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 2,
+    "voice": "SteelAcousticPick"
+  },
+  "T5 Style|Merengue.T158.prs|Pad": {
+    "msb": 8,
+    "lsb": 0,
+    "pc": 106,
+    "voice": "PopHoo"
+  },
+  "T5 Style|NewR&BBallad.T161.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "T5 Style|PopBossa2.T158.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "T5 Style|PopFlamenco.S751.prs|Pad": {
+    "msb": 104,
+    "lsb": 0,
+    "pc": 51,
+    "voice": "MediumTunePad"
+  },
+  "T5 Style|PopFlamenco.S751.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "T5 Style|PopRumba.T158.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 24,
+    "pc": 91,
+    "voice": "PunchyChordz"
+  },
+  "T5 Style|Ragtime2.T157.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 1,
+    "voice": "StandardKit"
+  },
+  "T5 Style|RockShuffle.T162.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 72,
+    "voice": "GermanClarinet"
+  },
+  "T5 Style|RomanticBallad.T153.prs|Phrase 1": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 4,
+    "voice": "SolidGuitar2"
+  },
+  "T5 Style|RomanticBallad.T153.prs|Phrase 2": {
+    "msb": 104,
+    "lsb": 2,
+    "pc": 72,
+    "voice": "GermanClarinet"
+  },
+  "T5 Style|StringConcerto.T150.prs|Rhythm 1": {
+    "msb": 127,
+    "lsb": 0,
+    "pc": 88,
+    "voice": "PowerKit1"
+  },
+  "T5 Style|Vallenato4-4.T158.prs|Pad": {
+    "msb": 8,
+    "lsb": 1,
+    "pc": 50,
+    "voice": "SeattleStrings"
+  }
+}
